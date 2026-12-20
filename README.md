@@ -46,3 +46,7 @@ Currently there is only the `simulation` subpacakge which holds the simulation c
 and the animation utilities.
 The `simulation.spacecraft` subpackage holds classes for a spacecraft (a base class), a mothership, and a cubesat.
 The `simulation.communication` holds utilities for simulating a communication link. (*This is still under development and untested*)
+
+## License
+
+This project is licensed under the MIT + NO CLAUDE License (MITNC-1.0, SPDX `LicenseRef-MITNC-1.0`). See [LICENSE](LICENSE) for the full terms.

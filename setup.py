@@ -13,6 +13,10 @@ setup(
     description="Simulation backend for AAS GN&C 2023 paper",
     author="Connor Fuhramn",
     author_email="connorfuhrman@arizona.edu",
+    license="LicenseRef-MITNC-1.0",
+    classifiers=[
+        "License :: Other/Proprietary License",
+    ],
     packages=find_packages(),
     install_requires=reqs,
 )
